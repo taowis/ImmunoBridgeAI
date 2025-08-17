@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "ImmunoBridgeAI: A lightweight, demo-ready platform for AI-assisted immunogenomics"
+authors:
+  - family-names: Lai
+    given-names: Kaitao
+date-released: "2025-08-13"
+version: "0.1.0"
+license: MIT

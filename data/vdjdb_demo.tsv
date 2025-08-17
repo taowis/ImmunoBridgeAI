@@ -1,0 +1,6 @@
+# Minimal demo-specificity table (not real biology)
+# Columns: chain,CDR3aa,V,J,epitope,organism,confidence
+chain	CDR3aa	V	J	epitope	organism	confidence
+TRB	CASSLGQETQYF	TRBV5-1	TRBJ2-1	GAD65	Human	2
+TRB	CASSIRSSYEQYF	TRBV20-1	TRBJ1-1	InsulinB:9-23	Human	1
+TRB	CASSQETQYF	TRBV5-1	TRBJ2-1	Unknown	-	0

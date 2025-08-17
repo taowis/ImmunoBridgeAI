@@ -1,0 +1,11 @@
+cell,subject,batch
+Cell1,CaseA,B1
+Cell2,CaseA,B1
+Cell3,CaseB,B1
+Cell4,CaseB,B1
+Cell5,Ctrl1,B1
+Cell6,CaseA,B2
+Cell7,CaseB,B2
+Cell8,Ctrl1,B2
+Cell9,Ctrl2,B2
+Cell10,Ctrl2,B2

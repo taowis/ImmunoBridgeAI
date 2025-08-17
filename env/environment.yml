@@ -1,0 +1,22 @@
+name: immunobridgeai
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - numpy
+  - pandas
+  - scikit-learn
+  - umap-learn
+  - matplotlib
+  - plotly
+  - networkx
+  - pip:
+      - streamlit
+      - shap
+      - pytest
+
+# Optional heavy deps (install only if needed):
+#   - anndata
+#   - pip:
+#       - scvi-tools
