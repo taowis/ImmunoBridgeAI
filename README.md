@@ -1,6 +1,6 @@
 # ImmunoBridgeAI
 
-**ImmunoBridgeAI** is a compact, reproducible demo platform showing how to bridge **immune repertoires (TCR/BCR)** and **single-cell profiles** to translational, explainable insights.
+**ImmunoBridgeAI** is a compact, reproducible platform showing how to bridge **immune repertoires (TCR/BCR)** and **single-cell profiles** to translational, explainable insights.
 
 > Ships with tiny demo datasets and fully working code—no external downloads needed.
 
@@ -61,6 +61,7 @@ ImmunoBridgeAI/
 ├── CITATION.cff                  # Citation metadata for academic reference
 ├── README.md                     # Project overview, usage, and documentation
 ├── requirements.txt              # Minimal Python dependencies for quick install
+├── pyproject.toml                # ✅ Modern Python packaging (setuptools build)
 ├── nextflow.config               # Global config for running Nextflow pipeline
 │
 ├── env/                          # Conda environment definitions
@@ -105,6 +106,9 @@ ImmunoBridgeAI/
 conda env create -f env/environment.yml
 conda activate immunobridgeai
 pytest -q
+# Install the package in editable mode from Python project file pyproject.toml
+pip install -e .
+# 2) then launch Streamlit
 streamlit run dashboard/app.py
 ```
 
